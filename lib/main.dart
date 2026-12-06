@@ -1,6 +1,6 @@
 import 'dart:async';
 import 'dart:math';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   runApp(const DlsLiteApp());
@@ -21,7 +21,6 @@ class DlsLiteApp extends StatelessWidget {
           primary: const Color(0xFF6366F1),
           secondary: const Color(0xFF22C55E),
           surface: const Color(0xFF1E293B),
-          background: const Color(0xFF0F172A),
         ),
         fontFamily: 'Roboto',
       ),
@@ -114,7 +113,7 @@ class _MainMenuScreenState extends State<MainMenuScreen> {
                     ),
                     boxShadow: [
                       BoxShadow(
-                        color: Colors.indigo.withOpacity(0.5),
+                        color: Colors.indigo.withValues(alpha: 0.5),
                         blurRadius: 15,
                         spreadRadius: 2,
                       ),
