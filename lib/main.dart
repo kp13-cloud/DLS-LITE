@@ -553,7 +553,6 @@ class _SquadScreenState extends State<SquadScreen> {
                       player.rating += 2;
                       _recalculateTeamRating();
                     });
-                    ScaffoldMessenger.format(context) // safe fallback
                     ScaffoldMessenger.of(context).showSnackBar(
                       SnackBar(content: Text('${player.name} upgraded successfully!')),
                     );
